@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>services</title>
+</head>
+<style>
+    .box{
+    position: relative;
+}
+@property --angle{
+    syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+}
+.box ::after, .box ::before{
+    content: '';
+    --angle: 0deg;
+    position: absolute;
+    background: conic-gradient(from var(--angle), transparent 70%, yellow);
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    border-radius: 22px;
+    padding: 4px;
+    animation: 2s spin linear infinite;
+}
+.box ::before{
+    filter: blur(1.5rem);
+    opacity: 0.5;
+}
+@keyframes spin{
+    from{
+      --angle:0deg;
+    }to{
+    --angle: 360deg
+    }
+}
+
+</style>
+<body style="line-height: 70px; background-color: rgb(94, 25, 1);">
+    <h1 style="color: orange;">SERVICES </h1>
+    <h2 style="color: orange;">I offer...</h2>
+    <div class="services" style="display: flex; gap: 70px; ">
+        <div class="box" style="background-color: rgb(187, 65, 65); width: 200px; height: 200px; border-radius: 22px; color: yellow;">
+            <ul style=" list-style: none;">
+                <li>Responsive webdesign</li>
+                <li><img src="c:\Users\USER\OneDrive\Documents\download.png" style="width: 100px; height: 100px; border-radius: 50%;"></li>
+            </ul>
+        </div>
+        <div class="box" style="background-color: rgb(187, 65, 65); width: 200px; height: 200px; border-radius: 22px; color: yellow;"><ul style=" list-style: none;"
+                <li>HTML 5 programming</li>
+                <li><img src="c:\Users\USER\OneDrive\Documents\download (2).png" style="width: 100px; height: 100px; border-radius: 50%;"></li>
+            </ul></div>
+        <div class="box" style="background-color: rgb(187, 65, 65); width: 200px; height: 200px; border-radius: 22px;color: yellow;">
+            <ul style=" list-style: none;">
+                <li>CSS 3 Programming</li>
+                <li><img src="c:\Users\USER\OneDrive\Documents\download (1).png"  style="width: 100px; height: 100px; border-radius: 50%;"></li>
+            </ul>
+        </div>
+    </div>
+    
+</body>
+</html>
